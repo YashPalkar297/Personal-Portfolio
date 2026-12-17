@@ -37,10 +37,6 @@ Portfolio/
 └── README.md
 ```
 
-## Live Demo
-
-Coming soon.
-
 ## Connect With Me
 
 - GitHub: https://github.com/YashPalkar297
